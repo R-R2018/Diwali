@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Happy Diwali 2025 ✨</title>
+<style>
+  * {
+    margin: 0; padding: 0; box-sizing: border-box;
+  }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #2b0000, #000);
+    color: #fff;
+    display: flex; flex-direction: column; align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+  }
+  header {
+    text-align: center;
+    font-size: 2.6em;
+    font-weight: 800;
+    color: gold;
+    margin-top: 30px;
+    text-shadow: 0 0 20px orange, 0 0 40px red;
+    animation: glow 2s ease-in-out infinite alternate;
+    z-index: 2;
+  }
+  @keyframes glow {
+    from { text-shadow: 0 0 15px gold; }
+    to { text-shadow: 0 0 35px orange; }
+  }
+  .diya-wrapper {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: flex; justify-content: center; align-items: center;
+    z-index: 2;
+  }
+  .diya {
+    width: 90px; height: 90px;
+    position: relative;
+    border-radius: 50% 50% 80% 80% / 60% 60% 100% 100%;
+    background: linear-gradient(90deg, #e67e22 55%, #b76e19 100%);
+    box-shadow: 0 0 45px 15px #ffaa00cc;
+    overflow: hidden;
+    animation: diya-glow 1.6s ease-in-out infinite alternate;
+  }
+  @keyframes diya-glow {
+    from { box-shadow: 0 0 30px 7px #ffd700cc; }
+    to { box-shadow: 0 0 70px 30px #ffad00ee; }
+  }
+  .flame {
+    position: absolute;
+    top: 5px; left: 30px;
+    width: 26px; height: 40px;
+    background: radial-gradient(ellipse at center, #fff600 55%, #ffa500 100%);
+    border-radius: 50% 50% 65% 65% / 60% 60% 100% 100%;
+    box-shadow: 0 0 35px 15px #fff740cc;
+    opacity: 0.9;
+    animation: flame-flicker 0.6s infinite alternate;
+  }
+  @keyframes flame-flicker {
+    0% { transform: rotate(-4deg) scaleY(1.12); }
+    100% { transform: rotate(4deg) scaleY(1); }
+  }
+  .card {
+    margin-top: 25px;
+    background: rgba(255, 215, 0, 0.12);
+    border: 2px solid rgba(255, 215, 0, 0.35);
+    border-radius: 25px;
+    padding: 25px 20px 30px;
+    width: 90%;
+    max-width: 480px;
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.35);
+    backdrop-filter: blur(12px);
+    text-align: center;
+    z-index: 10;
+  }
+  .card img {
+    width: 100%;
+    border-radius: 18px;
+    box-shadow: 0 0 50px rgba(255, 215, 0, 0.45);
+  }
+  .message {
+    font-size: 1.4em;
+    color: #ffd700;
+    margin-top: 18px;
+    text-shadow: 0 0 22px #ffb200cc;
+  }
+  input {
+    margin-top: 22px;
+    padding: 12px;
+    width: 82%;
+    max-width: 320px;
+    font-size: 1em;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+    text-align: center;
+    transition: box-shadow 0.3s ease;
+  }
+  input:focus {
+    box-shadow: 0 0 10px 3px gold;
+  }
+  button {
+    margin-top: 18px;
+    padding: 12px 26px;
+    background: linear-gradient(90deg, gold, orange);
+    color: #3b0000;
+    border: none;
+    border-radius: 35px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: all 0.35s ease;
+    font-weight: 700;
+    box-shadow: 0 0 20px gold;
+    user-select: none;
+  }
+  button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 30px gold;
+  }
+  .share-btn {
+    margin-top: 16px;
+    background: #25D366;
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 14px 28px;
+    border-radius: 55px;
+    font-weight: 800;
+    font-size: 1.1em;
+    text-decoration: none;
+    transition: 0.3s;
+    box-shadow: 0 0 14px rgba(37, 211, 102, 0.6);
+    animation: pulse 2.5s infinite;
+    user-select: none;
+  }
+  .share-btn:hover {
+    background: #1DA851;
+    transform: scale(1.08);
+    box-shadow: 0 0 25px rgba(37, 211, 102, 0.9);
+  }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 10px rgba(37, 211, 102, 0.4); }
+    50% { box-shadow: 0 0 22px rgba(37, 211, 102, 0.95); }
+    100% { box-shadow: 0 0 10px rgba(37, 211, 102, 0.4); }
+  }
+  footer {
+    margin-top: 45px;
+    font-size: 0.95em;
+    color: #ddd;
+    user-select: none;
+    z-index: 11;
+  }
+  @media (max-width: 600px) {
+    header { font-size: 2em; }
+    .message { font-size: 1.1em; }
+    .diya-wrapper { margin-top: 5px; }
+    .diya { width: 65px; height: 65px; }
+    input { width: 90%; max-width: 280px; }
+    button, .share-btn { font-size: 1em; padding: 10px 22px; border-radius: 30px; }
+  }
+
+  /* Fireworks Effect */
+  .firework {
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    background: radial-gradient(circle, #fff44f 50%, transparent 90%);
+    border-radius: 50%;
+    animation: firework 2s linear forwards;
+    pointer-events: none;
+    mix-blend-mode: screen;
+  }
+  @keyframes firework {
+    0% { transform: scale(1) translateY(0); opacity: 1; }
+    80% { opacity: 1; }
+    100% { transform: scale(4) translateY(-150px) rotate(720deg); opacity: 0; }
+  }
+</style>
+</head>
+<body>
+
+<audio id="bgMusic" src="https://audio.jukehost.co.uk/T1jkNHtGCsBMYmCRhjElcQCbKAxr501T" loop preload="auto"></audio>
+<header>✨ Happy Diwali 2025 ✨</header>
+
+<div class="diya-wrapper">
+  <div class="diya">
+    <div class="flame"></div>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://i.ibb.co/qMqhzV8d/your-image.jpg" alt="Diwali Lights" />
+  <div class="message">May your Diwali be filled with happiness and light!</div>
+
+  <input type="text" id="nameInput" placeholder="Enter your name" />
+  <br />
+  <button onclick="generateLink()">Generate Wish</button>
+
+  <!-- WhatsApp Button -->
+  <a id="whatsappLink" class="share-btn" style="display:none;" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="22" /> Send via WhatsApp
+  </a>
+</div>
+
+<footer>Created with ❤️ by Rishav Heartbeat</footer>
+
+<script>
+  // Fireworks animation on page load
+  function createFirework() {
+    for (let i = 0; i < 12; i++) {
+      const fw = document.createElement('span');
+      fw.className = 'firework';
+      fw.style.left = Math.random() * window.innerWidth * 0.95 + 'px';
+      fw.style.top = Math.random() * 60 + 10 + 'px';
+      document.body.appendChild(fw);
+      setTimeout(() => fw.remove(), 2000);
+    }
+  }
+
+  window.onload = () => {
+    setTimeout(() => {
+      createFirework();
+      setInterval(createFirework, 4000);
+    }, 800);
+  };
+
+  // Music autoplay on first click or touch
+  let musicStarted = false;
+  function playMusic() {
+    if (!musicStarted) {
+      document.getElementById('bgMusic').play().catch(() => {});
+      musicStarted = true;
+    }
+  }
+
+  document.body.addEventListener('click', playMusic);
+  document.body.addEventListener('touchstart', playMusic);
+
+  // Generate WhatsApp selectable wish link
+  function generateLink() {
+    const name = document.getElementById('nameInput').value.trim();
+    const whatsappLink = document.getElementById('whatsappLink');
+    if (name) {
+      const message = encodeURIComponent(
+        `✨ ${name} wishes you a very Happy Diwali! ✨
+May your life be full of joy, peace, and light! 🌟
+Visit: ${window.location.href}`
+      );
+      whatsappLink.href = `https://wa.me/?text=${message}`;
+      whatsappLink.style.display = 'inline-flex';
+    } else {
+      alert('Please enter your name first!');
+    }
+  }
+</script>
+
+</body>
+</html>
